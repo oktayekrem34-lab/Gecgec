@@ -1,0 +1,2 @@
+# Gecgec
+Başlıyoruz
